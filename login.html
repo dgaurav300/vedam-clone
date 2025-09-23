@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Vedam Institute</title>
+    <meta name="description" content="Login to your Vedam Institute student portal">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-page">
+    <!-- Header -->
+    <header class="header login-header">
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="assets/images/vedam-logo.svg" alt="Vedam Institute" class="logo-img">
+                        </a>
+                    </div>
+                    
+                    <div class="nav-actions">
+                        <a href="index.html" class="back-home-btn">
+                            <i class="fas fa-arrow-left"></i>
+                            Back to Home
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <div class="login-form-wrapper">
+                    <div class="login-header">
+                        <h1>Welcome Back!</h1>
+                        <p>Sign in to your Vedam Institute account</p>
+                    </div>
+
+                    <form class="login-form" id="loginForm">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                                <button type="button" class="toggle-password" onclick="togglePassword()">
+                                    <i class="fas fa-eye" id="toggleIcon"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="form-options">
+                            <div class="remember-me">
+                                <input type="checkbox" id="remember" name="remember">
+                                <label for="remember">Remember me</label>
+                            </div>
+                            <a href="#" class="forgot-password">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit" class="login-btn">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Sign In
+                        </button>
+
+                        <div class="divider">
+                            <span>or</span>
+                        </div>
+
+                        <div class="social-login">
+                            <button type="button" class="social-btn google-btn">
+                                <i class="fab fa-google"></i>
+                                Continue with Google
+                            </button>
+                            <button type="button" class="social-btn facebook-btn">
+                                <i class="fab fa-facebook-f"></i>
+                                Continue with Facebook
+                            </button>
+                        </div>
+
+                        <div class="signup-link">
+                            <p>Don't have an account? <a href="signup.html">Sign up here</a></p>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="login-info">
+                    <div class="info-content">
+                        <h3>Student Portal Access</h3>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Access study materials</li>
+                            <li><i class="fas fa-check"></i> Take mock tests</li>
+                            <li><i class="fas fa-check"></i> View results & analysis</li>
+                            <li><i class="fas fa-check"></i> Attend live classes</li>
+                            <li><i class="fas fa-check"></i> Get doubt resolution</li>
+                            <li><i class="fas fa-check"></i> Track progress</li>
+                        </ul>
+                        
+                        <div class="help-section">
+                            <h4>Need Help?</h4>
+                            <p>Contact our support team</p>
+                            <a href="tel:1800-102-2727" class="support-phone">
+                                <i class="fas fa-phone"></i>
+                                1800-102-2727
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer login-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Help Center</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <p class="copyright">© Vedam Educational Services Limited 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/login.js"></script>
+</body>
+</html>

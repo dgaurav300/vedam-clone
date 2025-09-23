@@ -1130,3 +1130,22 @@ body {
         font-size: 14px;
     }
 }
+
+/* Login Link Styles */
+.login-link {
+    background: linear-gradient(135deg, #2c5aa0 0%, #1e3a8a 100%) !important;
+    color: white !important;
+    border-radius: 6px;
+    padding: 8px 16px !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.login-link:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(44, 90, 160, 0.3);
+    background: linear-gradient(135deg, #1e3a8a 0%, #2c5aa0 100%) !important;
+}
