@@ -1,0 +1,9 @@
+<svg width="80" height="80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#e3f2fd" rx="10"/>
+  <rect x="15" y="20" width="50" height="40" fill="none" stroke="#2196f3" stroke-width="2" rx="5"/>
+  <circle cx="25" cy="30" r="2" fill="#2196f3"/>
+  <circle cx="25" cy="40" r="2" fill="#2196f3"/>
+  <circle cx="25" cy="50" r="2" fill="#2196f3"/>
+  <path d="M30 30 L55 30 M30 40 L55 40 M30 50 L55 50" stroke="#2196f3" stroke-width="1.5"/>
+  <text x="40" y="22" font-family="Arial, sans-serif" font-size="8" fill="#2196f3" text-anchor="middle">TEST</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg width="80" height="80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#fff3e0" rx="10"/>
+  <rect x="15" y="25" width="50" height="35" fill="none" stroke="#ff9800" stroke-width="2" rx="3"/>
+  <path d="M20 35 L60 35 M20 40 L60 40 M20 45 L60 45 M20 50 L60 50" stroke="#ff9800" stroke-width="1.5"/>
+  <rect x="20" y="15" width="40" height="8" fill="#ff9800" rx="2"/>
+  <text x="40" y="22" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">BOOK</text>
+</svg>

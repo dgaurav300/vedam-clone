@@ -1,0 +1,7 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f0e8f8"/>
+  <rect x="50" y="50" width="300" height="150" fill="#ffffff" stroke="#6b2c91" stroke-width="2" rx="5"/>
+  <text x="200" y="100" font-family="Arial, sans-serif" font-size="20" fill="#6b2c91" text-anchor="middle" font-weight="bold">NEET</text>
+  <text x="200" y="125" font-family="Arial, sans-serif" font-size="18" fill="#6b2c91" text-anchor="middle">Results 2025</text>
+  <text x="200" y="160" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">🎯 Excellent Results</text>
+</svg>
